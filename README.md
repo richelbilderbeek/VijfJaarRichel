@@ -1,5 +1,7 @@
 # Vijf Jaar Richel
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/vijfjaarrichel/).
+
 Branch|[![Travis CI logo](TravisCI.png)](https://travis-ci.org)
 ---|---
 master|[![Build Status](https://travis-ci.org/richelbilderbeek/VijfJaarRichel.svg?branch=master)](https://travis-ci.org/richelbilderbeek/VijfJaarRichel)
